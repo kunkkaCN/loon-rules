@@ -2,11 +2,11 @@
 # 订阅地址：
 # https://raw.githubusercontent.com/kunkkaCN/loon-rules/main/rules.list
 # 在 Loon 中添加远程规则订阅，更新订阅即可同步最新规则。
-# 策略组说明：DIRECT 为直连；香港时延优选 / 兜底后备策略 / 日本手动策略为 Loon 中已有的策略组名，须与 Loon 配置里的名字完全一致。
+# 注意：远程规则的策略由添加订阅时选择的策略决定，文件内不写策略；本规则集添加时请选择 DIRECT（直连）。
 
 # emby
-DOMAIN-SUFFIX,yuchu.tv,DIRECT
-DOMAIN-SUFFIX,okemby.org,DIRECT
-DOMAIN-SUFFIX,emby.my,DIRECT
-DOMAIN,speedtest-babybus.apple-cdn.net,DIRECT
-DOMAIN-SUFFIX,hk2.dylan.xin,DIRECT
+DOMAIN-SUFFIX,yuchu.tv
+DOMAIN-SUFFIX,okemby.org
+DOMAIN-SUFFIX,emby.my
+DOMAIN,speedtest-babybus.apple-cdn.net
+DOMAIN-SUFFIX,hk2.dylan.xin
