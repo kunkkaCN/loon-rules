@@ -1,0 +1,12 @@
+# Loon 远程分流规则（.lsr 格式）
+# 订阅地址：
+# https://mycloud.wwxx.uk/rules.lsr
+# 在 Loon 中添加远程规则订阅，更新订阅即可同步最新规则。
+# 注意：远程规则的策略由添加订阅时选择的策略决定，文件内不写策略；本规则集添加时请选择 DIRECT（直连）。
+
+# emby
+DOMAIN-SUFFIX,yuchu.tv
+DOMAIN-SUFFIX,okemby.org
+DOMAIN-SUFFIX,emby.my
+DOMAIN,speedtest-babybus.apple-cdn.net
+DOMAIN-SUFFIX,hk2.dylan.xin
